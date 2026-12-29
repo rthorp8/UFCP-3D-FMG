@@ -1,0 +1,14 @@
+src/types/underground.ts
+src/types/burg.ts
+src/model/underground/terrain.ts
+src/model/underground/geography.ts
+src/model/underground/registry.ts
+src/model/political/burgs-generator.ts
+src/model/generation-pipeline.ts
+src/controllers/political/burgs/burgs-overview.ts
+src/renderers/draw-underground.ts
+src/model/underground-terrain.scenarios.test.ts
+ufcp-rev01a/model-smoke.cjs
+ufcp-rev01b1/geography-smoke.cjs
+ufcp-rev01b2/geology-smoke.cjs
+ufcp-rev01b3/ (new documentation, pilot and tests)

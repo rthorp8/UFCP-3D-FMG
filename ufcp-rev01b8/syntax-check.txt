@@ -1,0 +1,9 @@
+src/types/underground.ts: 0 syntax diagnostics
+src/model/underground/ecology.ts: 0 syntax diagnostics
+src/model/underground/geography.ts: 0 syntax diagnostics
+src/model/underground/registry.ts: 0 syntax diagnostics
+src/model/generation-pipeline.ts: 0 syntax diagnostics
+src/renderers/draw-underground.ts: 0 syntax diagnostics
+src/controllers/political/burgs/burgs-overview.ts: 0 syntax diagnostics
+src/controllers/political/burgs/burg-editor.ts: 0 syntax diagnostics
+Total errors: 0

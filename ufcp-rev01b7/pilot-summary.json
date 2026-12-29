@@ -1,0 +1,183 @@
+{
+  "natural": {
+    "regions": 141,
+    "atmospheres": 105,
+    "overrides": [],
+    "layers": [
+      {
+        "id": 1,
+        "sites": 121,
+        "airChambers": 50,
+        "surfaceAir": 42,
+        "stagnant": 9,
+        "poor": 13,
+        "daylight": 38,
+        "condensation": 12,
+        "habitat": 0,
+        "minTemp": 10.05,
+        "maxTemp": 28.58,
+        "meanTemp": 19.17,
+        "meanHumidity": 79.44,
+        "climate": {
+          "temperate-humid": 23,
+          "temperate-dry": 15,
+          "warm-dry": 7,
+          "warm-humid": 5
+        }
+      },
+      {
+        "id": 2,
+        "sites": 126,
+        "airChambers": 60,
+        "surfaceAir": 21,
+        "stagnant": 40,
+        "poor": 55,
+        "daylight": 0,
+        "condensation": 40,
+        "habitat": 2,
+        "minTemp": 14.48,
+        "maxTemp": 41.49,
+        "meanTemp": 24.98,
+        "meanHumidity": 93.83,
+        "climate": {
+          "temperate-humid": 28,
+          "warm-humid": 29,
+          "hot": 3
+        }
+      },
+      {
+        "id": 3,
+        "sites": 122,
+        "airChambers": 50,
+        "surfaceAir": 11,
+        "stagnant": 48,
+        "poor": 50,
+        "daylight": 0,
+        "condensation": 44,
+        "habitat": 0,
+        "minTemp": 23.43,
+        "maxTemp": 49.21,
+        "meanTemp": 33.19,
+        "meanHumidity": 95.92,
+        "climate": {
+          "warm-humid": 28,
+          "hot": 20,
+          "temperate-humid": 2
+        }
+      },
+      {
+        "id": 4,
+        "sites": 116,
+        "airChambers": 32,
+        "surfaceAir": 1,
+        "stagnant": 32,
+        "poor": 32,
+        "daylight": 0,
+        "condensation": 32,
+        "habitat": 0,
+        "minTemp": 43.88,
+        "maxTemp": 73.93,
+        "meanTemp": 56.51,
+        "meanHumidity": 96.12,
+        "climate": {
+          "hot": 32
+        }
+      }
+    ]
+  },
+  "managed": {
+    "regions": 141,
+    "atmospheres": 105,
+    "overrides": [
+      {
+        "layer": 2,
+        "cell": 4,
+        "heatOffset": 5.789999999999999,
+        "ventilation": 100,
+        "light": 60
+      }
+    ],
+    "layers": [
+      {
+        "id": 1,
+        "sites": 121,
+        "airChambers": 50,
+        "surfaceAir": 42,
+        "stagnant": 9,
+        "poor": 13,
+        "daylight": 38,
+        "condensation": 12,
+        "habitat": 0,
+        "minTemp": 10.05,
+        "maxTemp": 28.58,
+        "meanTemp": 19.17,
+        "meanHumidity": 79.44,
+        "climate": {
+          "temperate-humid": 23,
+          "temperate-dry": 15,
+          "warm-dry": 7,
+          "warm-humid": 5
+        }
+      },
+      {
+        "id": 2,
+        "sites": 126,
+        "airChambers": 60,
+        "surfaceAir": 21,
+        "stagnant": 39,
+        "poor": 54,
+        "daylight": 0,
+        "condensation": 39,
+        "habitat": 3,
+        "minTemp": 14.48,
+        "maxTemp": 41.49,
+        "meanTemp": 25,
+        "meanHumidity": 93.24,
+        "climate": {
+          "temperate-dry": 1,
+          "temperate-humid": 27,
+          "warm-humid": 29,
+          "hot": 3
+        }
+      },
+      {
+        "id": 3,
+        "sites": 122,
+        "airChambers": 50,
+        "surfaceAir": 11,
+        "stagnant": 48,
+        "poor": 50,
+        "daylight": 0,
+        "condensation": 44,
+        "habitat": 0,
+        "minTemp": 23.43,
+        "maxTemp": 49.21,
+        "meanTemp": 33.19,
+        "meanHumidity": 95.92,
+        "climate": {
+          "warm-humid": 28,
+          "hot": 20,
+          "temperate-humid": 2
+        }
+      },
+      {
+        "id": 4,
+        "sites": 116,
+        "airChambers": 32,
+        "surfaceAir": 1,
+        "stagnant": 32,
+        "poor": 32,
+        "daylight": 0,
+        "condensation": 32,
+        "habitat": 0,
+        "minTemp": 43.88,
+        "maxTemp": 73.93,
+        "meanTemp": 56.51,
+        "meanHumidity": 96.12,
+        "climate": {
+          "hot": 32
+        }
+      }
+    ]
+  }
+}

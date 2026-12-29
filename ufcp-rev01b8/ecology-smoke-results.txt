@@ -1,0 +1,20 @@
+PASS deterministic ecology and upstream preservation
+PASS one ecology record per terrain site; no biological production in solid or collapsed rock
+PASS organic budget shared across layers and terrain subdivisions
+PASS zero energy configuration cannot generate biological productivity or food
+PASS trophic flows conserve energy and residual harvest does not exceed production
+PASS terrestrial, aquatic, fungal and microbial guilds have candidate assemblages
+PASS fantasy light alone is not energy; explicit fantasy enable and flux required
+PASS unique column/stratum mineral prospects resolve geological material and formation
+PASS connected biome region counts and identity are consistent
+PASS profile-specific compatibility and carrying capacity limited by food, water and space
+PASS managed habitat uses explicitly supplied inputs, preserves upstream and raises supported capacity
+PASS no farm calories from area or supplied B.7 illumination without explicit energy
+PASS invalid edits, duplicate profile IDs and oversize farm rejected atomically
+PASS hazards reflect flooded chambers and unstable geology
+PASS native serializer and record splitter round-trip ecology; B.7 compatibility and tamper rejection
+PASS all six native ecology renderer modes execute
+PASS surface climate staleness preserves ecology and blocks edits; environment replacement invalidates ecology
+PASS daylight-only ecosystems are independent of organic and chemical inputs
+PASS native opt-in fantasy geology, environment and ecology pipeline produces compatible registry
+19 ecology checks passed; actual model, save serializer/splitter and renderer executed with dependency doubles.

@@ -1,0 +1,13 @@
+PASS deterministic four-layer registry; seed changes result
+PASS all reference cells included, including seabed
+PASS independent reciprocal horizontal graph and non-overlapping vertical envelopes
+PASS explicit inter-layer links valid and not labeled travel routes
+PASS burg association accepts cell zero, ignores sky/surface and absent layers
+PASS coordinate movement and layer reassociation preserve depth and surface slot
+PASS native save record 57 round-trip, native burg record 15 preserved
+PASS legacy native record count and no cross-world registry leakage
+PASS changed reference detaches without discarding geography
+PASS configurable layers, atomic invalid request, node budget
+PASS malformed registry rejected, unsupported schema rejected
+
+11 foundation checks passed; 384 layer cells, 10 vertical candidates. Native serializer and splitter executed with application doubles.

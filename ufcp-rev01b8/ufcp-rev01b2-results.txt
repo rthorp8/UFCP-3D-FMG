@@ -1,0 +1,12 @@
+PASS natural catalogue and deterministic seed; no global random use
+PASS three ordered rock intervals and four layer samples including seabed
+PASS formation continuity over original grid including edges absent in B.1 candidates
+PASS fault candidates canonical, unique, actual reference edges and fracture halo
+PASS all six indices bounded and material properties reconciled
+PASS fantasy explicit opt-in; all natural families; no invented resource deposits
+PASS native save record 57 persists geology and legacy B.1 remains readable
+PASS malformed geological data rejected by native parser
+PASS changed reference blocks regeneration and preserves saved geology
+PASS geology replacement preserves all B.1 geometry and burg IDs
+{"cells":96,"layerCells":384,"materials":16,"usedMaterials":16,"columnFormations":130,"faults":36,"layerMaterials":[{"Limestone":8,"Dolostone":18,"Sandstone":24,"Shale":22,"Gypsum and evaporite":13,"Conglomerate":10,"Rhyolite":1},{"Limestone":5,"Dolostone":20,"Sandstone":19,"Shale":16,"Gypsum and evaporite":6,"Conglomerate":3,"Granite":2,"Basalt":3,"Rhyolite":7,"Volcanic tuff":5,"Slate":7,"Schist":1,"Marble":2},{"Limestone":1,"Dolostone":20,"Sandstone":18,"Shale":11,"Granite":1,"Basalt":3,"Gabbro":2,"Rhyolite":4,"Volcanic tuff":4,"Slate":10,"Schist":12,"Gneiss":3,"Marble":6,"Quartzite":1},{"Basalt":16,"Gabbro":28,"Schist":28,"Gneiss":12,"Marble":11,"Quartzite":1}]}
+10 geology checks passed; actual geology and native serializer/splitter executed with application doubles.

@@ -1,0 +1,58 @@
+{
+  "referenceCells": 96,
+  "vertical": 10,
+  "layers": [
+    {
+      "layer": 1,
+      "sites": 121,
+      "edges": 198,
+      "barriers": 32,
+      "faultEdges": 37,
+      "formationEdges": 130,
+      "basins": 20,
+      "floorElevationRange": [
+        -668.09,
+        1915.5
+      ]
+    },
+    {
+      "layer": 2,
+      "sites": 126,
+      "edges": 204,
+      "barriers": 39,
+      "faultEdges": 38,
+      "formationEdges": 142,
+      "basins": 25,
+      "floorElevationRange": [
+        -1414.4099999999999,
+        1301.87
+      ]
+    },
+    {
+      "layer": 3,
+      "sites": 122,
+      "edges": 201,
+      "barriers": 52,
+      "faultEdges": 39,
+      "formationEdges": 124,
+      "basins": 32,
+      "floorElevationRange": [
+        -2675.44,
+        89.92000000000007
+      ]
+    },
+    {
+      "layer": 4,
+      "sites": 116,
+      "edges": 195,
+      "barriers": 43,
+      "faultEdges": 39,
+      "formationEdges": 96,
+      "basins": 32,
+      "floorElevationRange": [
+        -6049.84,
+        -2920.1400000000003
+      ]
+    }
+  ]
+}

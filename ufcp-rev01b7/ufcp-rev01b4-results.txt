@@ -1,0 +1,15 @@
+PASS deterministic generation with distinct seed and no mutation of geography, geology, terrain or burgs
+PASS solid, open and collapsed states, natural origins, geometry and stability
+PASS natural passages use real terrain edges and no structural barrier or collapse is traversable
+PASS network partition is exactly connected components of open passages, includes isolated chambers
+PASS great chamber and physical habitat rules are derived, not universal eligibility
+PASS manual chamber edit rejects invalid dimensions atomically, recalculates connectivity
+PASS manual passage seal and unseal recompute components and preserve unrelated chambers
+PASS native map serializer and splitter persist edits and B.3 maps remain readable
+PASS malformed cavern registry and stale terrain binding rejected
+PASS detached geography retains saved caverns but cannot regenerate or edit
+PASS source terrain replacement and edits invalidate caverns, preserve earlier records and burgs
+PASS actual SVG renderer draws cavern states, connected networks and habitat view with DOM doubles
+PASS singleton terrain and zero passage components remain valid
+[{"layer":1,"sites":121,"solid":51,"open":60,"collapsed":10,"great":0,"habitat":2,"passages":26,"obstructed":29,"networks":35,"isolated":18,"greatNetworks":0,"largest":6,"volume":6762375.55},{"layer":2,"sites":126,"solid":59,"open":61,"collapsed":6,"great":22,"habitat":14,"passages":24,"obstructed":22,"networks":38,"isolated":28,"greatNetworks":14,"largest":10,"volume":35377307.21999999},{"layer":3,"sites":122,"solid":65,"open":50,"collapsed":7,"great":18,"habitat":17,"passages":12,"obstructed":18,"networks":38,"isolated":32,"greatNetworks":13,"largest":5,"volume":48860462.330000006},{"layer":4,"sites":116,"solid":84,"open":32,"collapsed":0,"great":8,"habitat":18,"passages":4,"obstructed":5,"networks":28,"isolated":24,"greatNetworks":5,"largest":2,"volume":46850996.91999999}]
+13 cavern checks passed; native model, serializer/splitter and renderer executed with application doubles.

@@ -1,0 +1,12 @@
+PASS native four-burg pilot; existing ground record unchanged
+PASS underground add has no surface route or development side effects
+PASS depth and layer validation is atomic
+PASS underground move preserves surface slot and does not create roads
+PASS surface removal promotes only another surface burg
+PASS placement below seabed keeps surface slot empty
+PASS surface + sky / underground / individual layer view
+PASS native burg JSON serialization and load repair preserves vertical records
+PASS load repair removes invalid underground ownership and restores a surface primary
+PASS unlocked underground records survive native burg regeneration with identity data intact
+
+10 model smoke checks passed. Native model executed with test doubles; not a full application run.

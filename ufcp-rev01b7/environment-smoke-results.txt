@@ -1,0 +1,19 @@
+PASS deterministic environment uses native Celsius snapshot; earlier registries and world unchanged
+PASS complete terrain coverage, finite temperatures and bounded indices
+PASS geothermal gradient uses positive local depth and converts feet to km
+PASS rock and flooded airless chambers have no atmospheric or habitat assignment
+PASS natural atmospheric links distinguish air access from pedestrian access and disconnected chambers
+PASS air is not propagated through sealed vertical or submerged passages
+PASS water influences local temperature, humidity and flooding hazards
+PASS humidity and condensation depend on ventilation and configured surface RH
+PASS light is separated into daylight, fantasy and supplied illumination
+PASS climatic regions have consistent membership, same climate and atmosphere, complete counts
+PASS environmental habitat only narrows B.6 physical water-aware suitability
+PASS manual supplied ventilation, illumination and heat offset preserve earlier registries and improve a candidate
+PASS bad overrides and generation parameters rejected atomically
+PASS native save serializer and record splitter preserve environment and older B.6 saves load
+PASS native renderer draws every environment view using actual model and DOM doubles
+PASS surface climate changes preserve historical registry, flag stale and prevent edits
+PASS upstream regeneration and vertical edits invalidate environment without altering other records
+{"natural":{"regions":141,"atmospheres":105,"overrides":[],"layers":[{"id":1,"sites":121,"airChambers":50,"surfaceAir":42,"stagnant":9,"poor":13,"daylight":38,"condensation":12,"habitat":0,"minTemp":10.05,"maxTemp":28.58,"meanTemp":19.17,"meanHumidity":79.44,"climate":{"temperate-humid":23,"temperate-dry":15,"warm-dry":7,"warm-humid":5}},{"id":2,"sites":126,"airChambers":60,"surfaceAir":21,"stagnant":40,"poor":55,"daylight":0,"condensation":40,"habitat":2,"minTemp":14.48,"maxTemp":41.49,"meanTemp":24.98,"meanHumidity":93.83,"climate":{"temperate-humid":28,"warm-humid":29,"hot":3}},{"id":3,"sites":122,"airChambers":50,"surfaceAir":11,"stagnant":48,"poor":50,"daylight":0,"condensation":44,"habitat":0,"minTemp":23.43,"maxTemp":49.21,"meanTemp":33.19,"meanHumidity":95.92,"climate":{"warm-humid":28,"hot":20,"temperate-humid":2}},{"id":4,"sites":116,"airChambers":32,"surfaceAir":1,"stagnant":32,"poor":32,"daylight":0,"condensation":32,"habitat":0,"minTemp":43.88,"maxTemp":73.93,"meanTemp":56.51,"meanHumidity":96.12,"climate":{"hot":32}}]},"managed":{"regions":141,"atmospheres":105,"overrides":[{"layer":2,"cell":4,"heatOffset":5.789999999999999,"ventilation":100,"light":60}],"layers":[{"id":1,"sites":121,"airChambers":50,"surfaceAir":42,"stagnant":9,"poor":13,"daylight":38,"condensation":12,"habitat":0,"minTemp":10.05,"maxTemp":28.58,"meanTemp":19.17,"meanHumidity":79.44,"climate":{"temperate-humid":23,"temperate-dry":15,"warm-dry":7,"warm-humid":5}},{"id":2,"sites":126,"airChambers":60,"surfaceAir":21,"stagnant":39,"poor":54,"daylight":0,"condensation":39,"habitat":3,"minTemp":14.48,"maxTemp":41.49,"meanTemp":25,"meanHumidity":93.24,"climate":{"temperate-dry":1,"temperate-humid":27,"warm-humid":29,"hot":3}},{"id":3,"sites":122,"airChambers":50,"surfaceAir":11,"stagnant":48,"poor":50,"daylight":0,"condensation":44,"habitat":0,"minTemp":23.43,"maxTemp":49.21,"meanTemp":33.19,"meanHumidity":95.92,"climate":{"warm-humid":28,"hot":20,"temperate-humid":2}},{"id":4,"sites":116,"airChambers":32,"surfaceAir":1,"stagnant":32,"poor":32,"daylight":0,"condensation":32,"habitat":0,"minTemp":43.88,"maxTemp":73.93,"meanTemp":56.51,"meanHumidity":96.12,"climate":{"hot":32}}]}}
+17 environmental checks passed; actual model, save serializer/splitter and renderer executed with dependency doubles.

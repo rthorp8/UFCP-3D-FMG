@@ -1,0 +1,11 @@
+SUITE ufcp-rev01a/model-smoke.cjs: 11 PASS lines; expected >=11; exit 0
+SUITE ufcp-rev01b1/geography-smoke.cjs: 11 PASS lines; expected >=11; exit 0
+SUITE ufcp-rev01b2/geology-smoke.cjs: 10 PASS lines; expected >=10; exit 0
+SUITE ufcp-rev01b3/terrain-smoke.cjs: 12 PASS lines; expected >=12; exit 0
+SUITE ufcp-rev01b4/cavern-smoke.cjs: 13 PASS lines; expected >=13; exit 0
+SUITE ufcp-rev01b5/hydrology-smoke.cjs: 17 PASS lines; expected >=17; exit 0
+SUITE ufcp-rev01b6/vertical-smoke.cjs: 16 PASS lines; expected >=16; exit 0
+SUITE ufcp-rev01b7/environment-smoke.cjs: 17 PASS lines; expected >=17; exit 0
+
+Combined run reached execution time limit before B.8 finished. 107 fresh passing checks; B.8 prior 19-check evidence retained in ufcp-rev01b8.
+Node v22.16.0; npm 10.9.2; npm registry ping failed EAI_AGAIN.

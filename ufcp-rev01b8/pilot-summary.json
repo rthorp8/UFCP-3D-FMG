@@ -1,0 +1,572 @@
+{
+  "natural": {
+    "regions": 165,
+    "deposits": 57,
+    "exposed": 27,
+    "budget": {
+      "organic": 299523.06741894246,
+      "daylight": 261.3121831751291,
+      "chemical": 11878.015010280953,
+      "fantasy": 0,
+      "residual": 50818.17589637208,
+      "respiration": 260844.21871602655,
+      "wildFood": 1449.6667426506579,
+      "managedFood": 0,
+      "provisions": 0
+    },
+    "overrides": [],
+    "layers": [
+      {
+        "id": 1,
+        "sites": 121,
+        "biomes": {
+          "rock": 61,
+          "fungal": 14,
+          "stream": 22,
+          "lake": 9,
+          "barren": 6,
+          "submerged": 9
+        },
+        "guildSites": {
+          "microbes": 54,
+          "fungi": 45,
+          "flora": 35,
+          "detritivores": 45,
+          "aquaticGrazers": 54,
+          "predators": 54,
+          "chemosynths": 16
+        },
+        "wildFood": 547.6036479553773,
+        "residual": 21222.151693412736,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 5,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 9,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 4,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "sites": 126,
+        "biomes": {
+          "rock": 65,
+          "fungal": 38,
+          "stream": 18,
+          "submerged": 1,
+          "barren": 3,
+          "lake": 1
+        },
+        "guildSites": {
+          "microbes": 58,
+          "fungi": 57,
+          "detritivores": 57,
+          "aquaticGrazers": 58,
+          "predators": 58,
+          "chemosynths": 20
+        },
+        "wildFood": 582.6720370256744,
+        "residual": 18823.36195845102,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 2,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 10,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 4,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "sites": 122,
+        "biomes": {
+          "fungal": 40,
+          "rock": 72,
+          "stream": 9,
+          "chemosynthetic": 1
+        },
+        "guildSites": {
+          "microbes": 50,
+          "fungi": 50,
+          "detritivores": 50,
+          "aquaticGrazers": 50,
+          "predators": 50,
+          "chemosynths": 15
+        },
+        "wildFood": 289.7137395674089,
+        "residual": 9670.351924335902,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "sites": 116,
+        "biomes": {
+          "rock": 84,
+          "fungal": 22,
+          "stream": 4,
+          "chemosynthetic": 6
+        },
+        "guildSites": {
+          "microbes": 32,
+          "fungi": 32,
+          "detritivores": 32,
+          "aquaticGrazers": 32,
+          "predators": 32,
+          "chemosynths": 10
+        },
+        "wildFood": 29.677318102197066,
+        "residual": 1102.3103201724107,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "managed": {
+    "regions": 165,
+    "deposits": 57,
+    "exposed": 27,
+    "budget": {
+      "organic": 299523.06741894246,
+      "daylight": 261.3121831751291,
+      "chemical": 11878.015010280953,
+      "fantasy": 0,
+      "residual": 50818.17589637208,
+      "respiration": 260844.21871602655,
+      "wildFood": 1449.6667426506579,
+      "managedFood": 33000,
+      "provisions": 38000
+    },
+    "overrides": [
+      {
+        "layer": 1,
+        "cell": 3,
+        "farmAreaFt2": 13041,
+        "substrateMJ": 100000,
+        "poweredLightMJ": 100000,
+        "provisionsMJ": 38000,
+        "treatedWaterFt3": 6500
+      }
+    ],
+    "layers": [
+      {
+        "id": 1,
+        "sites": 121,
+        "biomes": {
+          "rock": 61,
+          "fungal": 14,
+          "stream": 22,
+          "lake": 9,
+          "barren": 6,
+          "submerged": 9
+        },
+        "guildSites": {
+          "microbes": 54,
+          "fungi": 45,
+          "flora": 35,
+          "detritivores": 45,
+          "aquaticGrazers": 54,
+          "predators": 54,
+          "chemosynths": 16
+        },
+        "wildFood": 547.6036479553773,
+        "residual": 21222.151693412736,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 5,
+            "naturalCapacity": 0,
+            "supportedCapacity": 18
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 9,
+            "naturalCapacity": 0,
+            "supportedCapacity": 22
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 4,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "sites": 126,
+        "biomes": {
+          "rock": 65,
+          "fungal": 38,
+          "stream": 18,
+          "submerged": 1,
+          "barren": 3,
+          "lake": 1
+        },
+        "guildSites": {
+          "microbes": 58,
+          "fungi": 57,
+          "detritivores": 57,
+          "aquaticGrazers": 58,
+          "predators": 58,
+          "chemosynths": 20
+        },
+        "wildFood": 582.6720370256744,
+        "residual": 18823.36195845102,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 2,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 10,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 4,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "sites": 122,
+        "biomes": {
+          "fungal": 40,
+          "rock": 72,
+          "stream": 9,
+          "chemosynthetic": 1
+        },
+        "guildSites": {
+          "microbes": 50,
+          "fungi": 50,
+          "detritivores": 50,
+          "aquaticGrazers": 50,
+          "predators": 50,
+          "chemosynths": 15
+        },
+        "wildFood": 289.7137395674089,
+        "residual": 9670.351924335902,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "sites": 116,
+        "biomes": {
+          "rock": 84,
+          "fungal": 22,
+          "stream": 4,
+          "chemosynthetic": 6
+        },
+        "guildSites": {
+          "microbes": 32,
+          "fungi": 32,
+          "detritivores": 32,
+          "aquaticGrazers": 32,
+          "predators": 32,
+          "chemosynths": 10
+        },
+        "wildFood": 29.677318102197066,
+        "residual": 1102.3103201724107,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "fantasy": {
+    "regions": 167,
+    "deposits": 58,
+    "exposed": 29,
+    "budget": {
+      "organic": 299019.0407031285,
+      "daylight": 261.45532932450124,
+      "chemical": 10970.675428415234,
+      "fantasy": 93508.72297322088,
+      "residual": 62422.383374089564,
+      "respiration": 341337.51105999964,
+      "wildFood": 1462.521175471236,
+      "managedFood": 0,
+      "provisions": 0
+    },
+    "overrides": [],
+    "layers": [
+      {
+        "id": 1,
+        "sites": 121,
+        "biomes": {
+          "rock": 62,
+          "fungal": 15,
+          "stream": 20,
+          "lake": 8,
+          "barren": 6,
+          "submerged": 8,
+          "fantasy": 2
+        },
+        "guildSites": {
+          "microbes": 53,
+          "fungi": 45,
+          "flora": 35,
+          "detritivores": 45,
+          "aquaticGrazers": 53,
+          "predators": 53,
+          "chemosynths": 14,
+          "fantasyProducers": 2
+        },
+        "wildFood": 550.0172624091773,
+        "residual": 22251.195970009125,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 5,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 9,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 4,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "sites": 125,
+        "biomes": {
+          "rock": 66,
+          "fungal": 35,
+          "fantasy": 4,
+          "stream": 15,
+          "submerged": 1,
+          "barren": 3,
+          "lake": 1
+        },
+        "guildSites": {
+          "microbes": 56,
+          "fungi": 55,
+          "detritivores": 55,
+          "aquaticGrazers": 56,
+          "predators": 56,
+          "fantasyProducers": 4,
+          "chemosynths": 19
+        },
+        "wildFood": 582.8745071216388,
+        "residual": 24947.515431857588,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 1,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 5,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 2,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "sites": 122,
+        "biomes": {
+          "fungal": 39,
+          "rock": 72,
+          "stream": 8,
+          "chemosynthetic": 1,
+          "fantasy": 2
+        },
+        "guildSites": {
+          "microbes": 50,
+          "fungi": 50,
+          "detritivores": 50,
+          "aquaticGrazers": 50,
+          "predators": 50,
+          "chemosynths": 14,
+          "fantasyProducers": 2
+        },
+        "wildFood": 304.3265065637277,
+        "residual": 14138.860491027843,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "sites": 114,
+        "biomes": {
+          "rock": 85,
+          "fungal": 20,
+          "stream": 2,
+          "fantasy": 1,
+          "chemosynthetic": 6
+        },
+        "guildSites": {
+          "microbes": 29,
+          "fungi": 29,
+          "detritivores": 29,
+          "aquaticGrazers": 29,
+          "predators": 29,
+          "chemosynths": 11,
+          "fantasyProducers": 1
+        },
+        "wildFood": 25.302899376692395,
+        "residual": 1084.8114811950427,
+        "profiles": [
+          {
+            "id": "surface-baseline",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "cavern-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          },
+          {
+            "id": "heat-adapted",
+            "compatible": 0,
+            "naturalCapacity": 0,
+            "supportedCapacity": 0
+          }
+        ]
+      }
+    ]
+  }
+}

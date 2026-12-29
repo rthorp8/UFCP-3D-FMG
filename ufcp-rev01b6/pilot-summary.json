@@ -1,0 +1,123 @@
+{
+  "default": {
+    "links": 85,
+    "kinds": {
+      "entrance": 11,
+      "sinkhole": 30,
+      "spring": 1,
+      "naturalShaft": 43
+    },
+    "access": {
+      "climb": 45,
+      "water-only": 40
+    },
+    "flowing": 3,
+    "springs": 1,
+    "manual": 0,
+    "budget": {
+      "cavernRecharge": 193302972.26386774,
+      "retainedAnnual": 171714447.1292306,
+      "springDischarge": 1930535.0739052128,
+      "unresolvedOverflow": 19657990.060731895,
+      "interlayerTransfer": 7101443.419532765,
+      "attributedInfiltration": 80442274.92746937
+    },
+    "layers": [
+      {
+        "id": 1,
+        "foot": 0,
+        "climb": 20,
+        "networks": 22,
+        "habitat": 0,
+        "waterIn": 0
+      },
+      {
+        "id": 2,
+        "foot": 0,
+        "climb": 11,
+        "networks": 23,
+        "habitat": 10,
+        "waterIn": 7101443.419532765
+      },
+      {
+        "id": 3,
+        "foot": 0,
+        "climb": 3,
+        "networks": 27,
+        "habitat": 13,
+        "waterIn": 0
+      },
+      {
+        "id": 4,
+        "foot": 0,
+        "climb": 0,
+        "networks": 25,
+        "habitat": 18,
+        "waterIn": 0
+      }
+    ]
+  },
+  "edited": {
+    "links": 85,
+    "kinds": {
+      "constructedEntrance": 1,
+      "entrance": 10,
+      "sinkhole": 30,
+      "spring": 1,
+      "naturalShaft": 41,
+      "stairway": 1,
+      "constructedShaft": 1
+    },
+    "access": {
+      "foot": 2,
+      "climb": 43,
+      "water-only": 39,
+      "closed": 1
+    },
+    "flowing": 2,
+    "springs": 1,
+    "manual": 3,
+    "budget": {
+      "cavernRecharge": 193302972.26386774,
+      "retainedAnnual": 165191345.03624323,
+      "springDischarge": 1930535.0739052128,
+      "unresolvedOverflow": 26181092.153719265,
+      "interlayerTransfer": 578341.3265453931,
+      "attributedInfiltration": 79088834.6614998
+    },
+    "layers": [
+      {
+        "id": 1,
+        "foot": 1,
+        "climb": 20,
+        "networks": 22,
+        "habitat": 0,
+        "waterIn": 0
+      },
+      {
+        "id": 2,
+        "foot": 0,
+        "climb": 11,
+        "networks": 24,
+        "habitat": 10,
+        "waterIn": 578341.3265453931
+      },
+      {
+        "id": 3,
+        "foot": 0,
+        "climb": 3,
+        "networks": 27,
+        "habitat": 13,
+        "waterIn": 0
+      },
+      {
+        "id": 4,
+        "foot": 0,
+        "climb": 0,
+        "networks": 25,
+        "habitat": 18,
+        "waterIn": 0
+      }
+    ]
+  }
+}

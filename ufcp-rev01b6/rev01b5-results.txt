@@ -1,0 +1,19 @@
+PASS deterministic and independent; no mutation of prior registries or surface civilization
+PASS shared column recharge split across all layers and local subdivisions; budget conservation
+PASS aquifer membership follows permeable same-formation unblocked edges; storage and water table bounds
+PASS drainage uses actual open passage endpoints, strictly downhill; every basin terminates
+PASS basin recharge conserved through routing and sink overflow/retention accounting
+PASS standing water constrained by void volume, floods eliminate dry traversal and habitat
+PASS flow, discharge, waterfalls, sumps and navigation use conservative passage criteria
+PASS zero recharge gives no flowing or standing water and zero stored groundwater
+PASS terminal reservoir edit is persistent and basin recomputation preserves upstream data
+PASS invalid configuration, invalid site, negative recharge and nonterminal retention rejected atomically
+PASS native serialization and splitter preserve manual hydrology; B.4 without hydrology still reads
+PASS malformed and stale hydrology rejected by native parser
+PASS actual renderer draws all six hydrology overlays with DOM doubles
+PASS detached geography preserves hydrology but rejects generation and editing
+PASS upstream edits invalidate hydrology; rejected edits preserve it; civilization remains unchanged
+PASS controlled gentle-gradient passage yields navigation candidate; seal removes the link
+PASS wetter actual pilot produces river-class passages and supports an edited terminal reservoir
+[{"layer":1,"sites":121,"aquifers":58,"groundwater":2094646637.2142348,"recharge":353385137.5291918,"basins":36,"lakes":26,"reservoirs":0,"flooded":10,"streams":24,"dry":0,"standing":767220.9967773515,"waterways":24,"river":0,"stream":4,"waterfall":14,"sump":6,"navigable":0,"habitat":0},{"layer":2,"sites":126,"aquifers":61,"groundwater":1099695878.9628847,"recharge":167528161.2699224,"basins":42,"lakes":41,"reservoirs":0,"flooded":1,"streams":19,"dry":0,"standing":406007.8665407111,"waterways":19,"river":0,"stream":1,"waterfall":17,"sump":1,"navigable":0,"habitat":10},{"layer":3,"sites":122,"aquifers":45,"groundwater":461605977.509509,"recharge":72622866.19923487,"basins":41,"lakes":41,"reservoirs":0,"flooded":0,"streams":9,"dry":0,"standing":161181.68030743767,"waterways":9,"river":0,"stream":0,"waterfall":9,"sump":0,"navigable":0,"habitat":13},{"layer":4,"sites":116,"aquifers":35,"groundwater":60697650.67294131,"recharge":13811742.286373777,"basins":28,"lakes":28,"reservoirs":0,"flooded":0,"streams":4,"dry":0,"standing":18573.048509001914,"waterways":4,"river":0,"stream":0,"waterfall":4,"sump":0,"navigable":0,"habitat":18}]
+17 hydrology checks passed; native model, serializer/splitter and renderer executed with application doubles.

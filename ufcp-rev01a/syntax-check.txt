@@ -1,0 +1,1 @@
+TypeScript syntax parse: 26 changed/new .ts files, 0 parse errors. This is not a project type-check.

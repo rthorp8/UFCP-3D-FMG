@@ -1,0 +1,9 @@
+src/types/underground.ts 0
+src/model/underground/environment.ts 0
+src/model/underground/geography.ts 0
+src/model/underground/registry.ts 0
+src/model/generation-pipeline.ts 0
+src/renderers/draw-underground.ts 0
+src/controllers/political/burgs/burgs-overview.ts 0
+src/controllers/political/burgs/burg-editor.ts 0
+Syntax errors: 0

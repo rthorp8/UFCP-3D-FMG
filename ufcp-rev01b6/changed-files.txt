@@ -1,0 +1,9 @@
+src/types/underground.ts
+src/model/underground/vertical.ts
+src/model/underground/registry.ts
+src/model/underground/geography.ts
+src/model/generation-pipeline.ts
+src/controllers/political/burgs/burgs-overview.ts
+src/controllers/political/burgs/burg-editor.ts
+src/renderers/draw-underground.ts
+src/model/underground-vertical.scenarios.test.ts
